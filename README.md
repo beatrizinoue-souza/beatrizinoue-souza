@@ -1,5 +1,5 @@
 
-<h1 align="left">Olá! Eu sou a Beatriz Inoue 👋</h1>
+<h1 align="left">Olá! Eu sou a Beatriz Inoue </h1>
 
 <p align="left">
   Estudante de Ciência de Dados e Inteligência Artificial na PUC-SP.
