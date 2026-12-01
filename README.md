@@ -14,7 +14,7 @@
   Atualmente, estou desenvolvendo meus conhecimentos em estatística, Python, SQL, Machine Learning e automação de processos, buscando conectar teoria e prática por meio de projetos acadêmicos e experiências profissionais.
 </p>
 
-<h2 align="left">🚀 Projetos em destaque</h2>
+<h2 align="left"> Projetos em destaque</h2>
 
 | Projeto | O que foi desenvolvido | Tecnologias |
 |---|---|---|
@@ -23,7 +23,7 @@
 | [Ajuda Humanitária](https://github.com/beatrizinoue-souza/mineracao-dados-ajuda-humanitaria) | Agrupamento de 167 países em perfis de necessidade socioeconômica. | Python, K-Means, Ward |
 | [Portal Escola](https://github.com/beatrizinoue-souza/portal-escola-provincia-nagasaki) | Desenvolvimento de portal institucional com banco de dados e painel administrativo. | PHP, MySQL, JavaScript |
 
-<h2 align="left">🛠️ Tecnologias e ferramentas</h2>
+<h2 align="left">Tecnologias e ferramentas</h2>
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -35,7 +35,7 @@
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 </p>
 
-<h2 align="left">🎯 Objetivos profissionais</h2>
+<h2 align="left">Objetivos profissionais</h2>
 
 <p align="left">
   Continuar evoluindo na área de dados e inteligência artificial, aprofundando meus conhecimentos técnicos e desenvolvendo soluções que conectem tecnologia, análise e negócios.
@@ -43,7 +43,7 @@
   Acredito que a Inteligência Artificial representa uma grande oportunidade de transformação e quero aprender a utilizá-la de maneira responsável, estratégica e consciente.
 </p>
 
-<h2 align="left">📫 Vamos nos conectar?</h2>
+<h2 align="left"></h2>
 
 <p align="left">
   <a href="https://www.linkedin.com/in/beatriz-inoue/" target="_blank">
